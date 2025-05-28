@@ -1,5 +1,10 @@
 **Formação**
 
+[Doc geral](https://github.com/Wanderson304/VMWare-Workspace-ONE/wiki/Treinamento) <br>
+
+Associado a [VMWare Workspace ONE](https://github.com/Wanderson304/VMWare-Workspace-ONE/wiki/Treinamento) <br>
+
+
 [Visão geral do VMware Horizon Cloud](https://www.youtube.com/watch?v=KLOhutKJ1BI) <br>
 [Novidades do Vmware Horizon 7.2](https://www.youtube.com/watch?v=CWbcDHyPCv0) <br>
 [VMware Horizon Training | 01 - Introduction and Technical Overview](https://www.youtube.com/watch?v=Oz9y0qhnSrI&list=PLcRhfKiWZmM9iWmlQORn2oQmZaCXCUEX9) <br>
